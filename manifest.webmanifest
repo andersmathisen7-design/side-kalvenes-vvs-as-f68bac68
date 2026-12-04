@@ -1,0 +1,25 @@
+{
+  "name": "Kalvenes VVS AS",
+  "short_name": "Kalvenes VVS",
+  "description": "Kalvenes VVS AS er et rørleggerfirma på Ulset. Ta kontakt på telefon eller e-post når du trenger hjelp med rør, vann eller avløp.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f6b6b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
